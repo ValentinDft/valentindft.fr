@@ -12,7 +12,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Architecture
 
-Angular 21 portfolio with SSR (Server-Side Rendering). Uses standalone components exclusively (no NgModules).
+Angular 22 portfolio with SSR (Server-Side Rendering). Uses standalone components exclusively (no NgModules).
 
 **Entry points:**
 - `src/main.ts` - Browser bootstrap
@@ -41,13 +41,13 @@ my-component/
 
 - Use `input()` and `output()` functions instead of decorators
 - Use signals for state management; use `computed()` for derived state
-- Use `ChangeDetectionStrategy.OnPush` in components
+- Do NOT set `changeDetection` — `OnPush` is the default in Angular 22 (set `ChangeDetectionStrategy.Eager` only on a component that genuinely needs eager checking)
 - Use native control flow (`@if`, `@for`, `@switch`) in templates
 - Use `inject()` function instead of constructor injection
 - Use `NgOptimizedImage` for static images
 - Put host bindings in `host` object of decorator (not `@HostBinding`/`@HostListener`)
 - Use class bindings instead of `ngClass`, style bindings instead of `ngStyle`
-- Do NOT set `standalone: true` (it's the default in Angular 21)
+- Do NOT set `standalone: true` (it's the default in Angular 22)
 
 ## SCSS Conventions
 

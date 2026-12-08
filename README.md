@@ -1,10 +1,10 @@
 # Portfolio
 
-Mon portfolio de developpeur web, construit avec Angular 21 et le rendu cote serveur (SSR).
+Mon portfolio de developpeur web, construit avec Angular 22 et le rendu cote serveur (SSR).
 
 ## Stack technique
 
-- **Framework**: Angular 21 (standalone components)
+- **Framework**: Angular 22 (standalone components)
 - **Rendu**: Server-Side Rendering (SSR) avec Express
 - **Styles**: SCSS (mobile-first, BEM)
 - **Tests**: Vitest

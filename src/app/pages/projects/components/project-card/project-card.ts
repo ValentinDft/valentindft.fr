@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
 import { ProjectEntry } from '../../../../interfaces/project-entry.interface';
 import { Chip } from '../../../../components/chip/chip';
@@ -11,7 +11,6 @@ import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons';
   imports: [NgOptimizedImage, Chip, FaIconComponent],
   templateUrl: './project-card.html',
   styleUrl: './project-card.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ProjectCard {
   public projectData = input<ProjectEntry | null>(null);

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { EDUCATIONS_DATA } from '../../../../datas/educations-data';
 import { ExperienceCard } from '../experience-card/experience-card';
 
@@ -6,7 +6,6 @@ import { ExperienceCard } from '../experience-card/experience-card';
   selector: 'app-education',
   templateUrl: './education.html',
   styleUrl: './education.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [ExperienceCard],
 })
 export class Education {

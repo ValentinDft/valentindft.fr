@@ -6,9 +6,10 @@ import {
   faDocker,
   faGitAlt,
   faGithub,
-  faHtml5, faJira,
+  faHtml5,
+  faJira,
   faJs,
-  faReact
+  faReact,
 } from '@fortawesome/free-brands-svg-icons';
 
 @Component({
